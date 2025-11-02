@@ -1,0 +1,129 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body {
+    background-color: rgba(250, 241, 210, 0.809);
+    font-family: 'Zalando Sans SemiExpanded', sans-serif;
+}
+
+/*Header*/
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 10px;
+    font-size: clamp(1.2rem, 2vw, 2rem);
+    font-weight: 800;
+    text-align: center;
+}
+
+/*Removes list items*/
+ul li {
+    list-style: none;
+}
+
+
+
+/*Displays*/
+ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 20px;
+    margin: 0 auto;
+    max-width: 1400px;
+}
+/*Product Card*/
+li {
+    text-align: center;
+    border: dotted 5px rgb(0, 0, 0);
+    background-color: rgb(243, 232, 176);
+    border-radius: 20px;
+    padding: 20px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+li:hover {
+    background-color: rgb(237, 210, 223);
+}
+
+/*Product Images*/
+.slide {
+    border-radius: 20px;
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+.slide:hover {
+    transform: scale(1.1);
+}
+
+/*Text Styles*/
+.product-title {
+    line-height: 1.2;
+    font-size: 1.3rem;
+    font-weight: 800;
+    padding: 20px 10px;
+    
+}
+.price {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1rem;
+    font-weight: 550;
+    padding-top: 20px;
+}
+
+
+.description {
+    font-size: 0.9rem;
+    font-weight: 100;
+    padding: 20px;
+    line-height: 1.4;
+}
+
+/*footer*/
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 30px;
+}
+/*Responsive Design*/
+@media (max-width: 900px) {
+    ul {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+    }
+    li{
+        padding: 15px;
+    }
+    .product-title {
+        font-size: 1.1rem;
+    }
+    .description {
+        font-size: 0.85rem;
+    }
+}
+@media (max-width: 600px) {
+    header {
+        font-size: 1.2rem;
+        margin: 20px 0;
+    }
+    ul {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin: 0 10px;
+    }
+    li {
+        padding: 10px;
+    }
+    .slide {
+        max-width: 180px;
+    }
+    .description {
+        font-size: 0.8rem;
+    }
+}
